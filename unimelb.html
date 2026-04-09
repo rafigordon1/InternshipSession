@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Horizon University</title>
+    <style>
+        /* CSS reset and basic styles */
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+        }
+        body { 
+            color: #1a1a1a; 
+            line-height: 1.6; 
+            background-color: #ffffff;
+        }
+        
+        /* Typography */
+        h1, h2, h3 { 
+            color: #092140; 
+            margin-bottom: 1rem; 
+            font-weight: 700;
+        }
+        
+        /* Navigation */
+        header { 
+            background-color: #092140; 
+            color: white; 
+            padding: 1.5rem 5%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+        .logo { 
+            font-size: 1.5rem; 
+            font-weight: 800; 
+            letter-spacing: 0.5px;
+        }
+        nav ul { 
+            list-style: none; 
+            display: flex; 
+            gap: 2.5rem; 
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: 500; 
+            font-size: 1.1rem;
+            transition: color 0.3s ease; 
+        }
+        nav a:hover { 
+            color: #a3c4f3; 
+        }
+        
+        /* Hero Section */
+        .hero { 
+            background-color: #f7f9fc; 
+            padding: 8rem 5%; 
+            text-align: left; 
+            border-bottom: 6px solid #2b6cb0; 
+        }
+        .hero h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 1.5rem; 
+            max-width: 800px;
+        }
+        .hero p { 
+            font-size: 1.25rem; 
+            max-width: 700px; 
+            margin-bottom: 2.5rem; 
+            color: #4a5568; 
+        }
+        .btn { 
+            display: inline-block; 
+            background-color: #2b6cb0; 
+            color: #ffffff; 
+            padding: 1rem 2.5rem; 
+            text-decoration: none; 
+            font-weight: 600; 
+            border-radius: 4px; 
+            transition: background-color 0.3s ease; 
+        }
+        .btn:hover { 
+            background-color: #1a4971; 
+        }
+        
+        /* Content Sections */
+        .section { 
+            padding: 6rem 5%; 
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .section-header h2 {
+            font-size: 2.5rem;
+        }
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 3rem; 
+        }
+        .card { 
+            border: 1px solid #e2e8f0; 
+            padding: 2.5rem; 
+            border-radius: 8px; 
+            background: white; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+        .card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 12px 24px rgba(0,0,0,0.06); 
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            color: #2b6cb0;
+        }
+        
+        /* Footer */
+        footer { 
+            background-color: #092140; 
+            color: #a0aec0; 
+            padding: 4rem 5%; 
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #1a365d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Global Horizon University</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#">Study</a></li>
+                <li><a href="#">Research</a></li>
+                <li><a href="#">Connect</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Discover Your Potential</h1>
+        <p>A globally recognized institution dedicated to rigorous research, innovative design, and shaping the leaders of tomorrow.</p>
+        <a href="#" class="btn">Explore Programs</a>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Areas of Study</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Design & Technology</h3>
+                <p>Focusing on human-centered solutions, interface design, and creating impactful digital experiences.</p>
+            </div>
+            <div class="card">
+                <h3>Arts & Sciences</h3>
+                <p>Fostering critical thinking through comprehensive programs in humanities, natural sciences, and social dynamics.</p>
+            </div>
+            <div class="card">
+                <h3>Business & Innovation</h3>
+                <p>Developing strategic minds ready to tackle modern economic challenges and lead sustainable enterprises.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo" style="font-size: 1.2rem; color: white;">Global Horizon</div>
+        <p>&copy; 2026 Global Horizon University. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Foundational script for interactivity
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('University landing page layout initialized.');
+            
+            // Example hook for future interactions
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Logic for navigating to specific study areas could go here
+                });
+            });
+        });
+    </script>
+</body>
+</html>
